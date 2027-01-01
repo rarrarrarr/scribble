@@ -32,7 +32,7 @@ jobs:
         with:
           persist-credentials: false  # don't leave the GitHub token in .git/config for later steps
 
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
         with:
           # the cache is shared with CI runs on main, which run every dependency
           enable-cache: false
@@ -72,7 +72,7 @@ jobs:
         with:
           persist-credentials: false  # don't leave the GitHub token in .git/config for later steps
 
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
 
       # GitHub's runners have no GPU, so the GPU tests skip here: run `uv run pytest`
       # on a machine with one before releasing (see README, Releasing).
